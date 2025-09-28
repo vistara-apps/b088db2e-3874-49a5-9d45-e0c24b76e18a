@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "CineChain",
+    "subtitle": "Built with Zara",
+    "description": "CineChain is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://b088db2e387449a59d45e0c24b76e18a-euna.vercel.app",
+    "splashImageUrl": "https://b088db2e387449a59d45e0c24b76e18a-euna.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://b088db2e387449a59d45e0c24b76e18a-euna.vercel.app/image.png",
+    "tagline": "CineChain",
+    "screenshotUrls": [
+      "https://b088db2e387449a59d45e0c24b76e18a-euna.vercel.app/screenshot.png",
+      "https://b088db2e387449a59d45e0c24b76e18a-euna.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://b088db2e387449a59d45e0c24b76e18a-euna.vercel.app/api/webhook"
+  }
+}
